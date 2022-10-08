@@ -1,0 +1,1 @@
+![Images](C:\Users\Administrador\Desktop\puc\1semestre\pmv-ads-2022-2-e1-proj-web-t4-sazonalidade\docs)
